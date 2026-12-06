@@ -1,6 +1,6 @@
 """مولّد تلقائياً — مكتبة rainbow_api لـ APL.
 
-مكتبة rainbow للغة APL.
+مكتبة rainbow_api — مكتبة rainbow للغة APL للغة APL.
 
 كل الأسماء وُلّدت آلياً من معرّفات الحزمة الحقيقية rainbow، وتُرجم كل اسم إلى مسار
 Python كامل. كل عنصر يشير إلى كائن Python حقيقي في الحزمة.
@@ -17,14 +17,10 @@ RAINBOW_API_FUNCS = {
     "رينبو_اجيلينت_اكامل_دوك_معلومات": "rainbow.agilent.acaml.doc_info",
     "رينبو_اجيلينت_اكامل_سيكتيونس": "rainbow.agilent.acaml.sections",
     "رينبو_اجيلينت_اكامل_فهرس": "rainbow.agilent.acaml.index",
-    "رينبو_اجيلينت_امكس_اقرأ": "rainbow.agilent.amx.read",
-    "رينبو_اجيلينت_امكس_اقرأ_شغّل": "rainbow.agilent.amx.read_run",
-    "رينبو_اجيلينت_امكس_جد": "rainbow.agilent.amx.find",
     "رينبو_اجيلينت_تسلسل_بارس_بيكس": "rainbow.agilent.sequence.parse_peaks",
     "رينبو_اجيلينت_تسلسل_بارس_هيدير": "rainbow.agilent.sequence.parse_header",
     "رينبو_اجيلينت_تسلسل_جد": "rainbow.agilent.sequence.find",
     "رينبو_اجيلينت_تسلسل_جد_نتيجة_دوكومينت": "rainbow.agilent.sequence.find_result_document",
-    "رينبو_اجيلينت_تسلسل_ينجيكتيون_جراوبس": "rainbow.agilent.sequence.injection_groups",
     "رينبو_اجيلينت_تشيمستاتيون_اقرأ_عينة_ميتاداتا": "rainbow.agilent.chemstation.read_sample_metadata",
     "رينبو_اجيلينت_تشيمستاتيون_اقرأ_نص": "rainbow.agilent.chemstation.read_string",
     "رينبو_اجيلينت_تشيمستاتيون_اقرأ_هيدير": "rainbow.agilent.chemstation.read_header",
@@ -36,28 +32,18 @@ RAINBOW_API_FUNCS = {
     "رينبو_اجيلينت_تشيمستاتيون_بارس_مس_بارتيال": "rainbow.agilent.chemstation.parse_ms_partial",
     "رينبو_اجيلينت_تشيمستاتيون_بارس_ملف": "rainbow.agilent.chemstation.parse_file",
     "رينبو_اجيلينت_تشيمستاتيون_بارس_ميتاداتا": "rainbow.agilent.chemstation.parse_metadata",
-    "رينبو_اجيلينت_تشيمستاتيون_بارس_هيدير": "rainbow.agilent.chemstation.parse_header",
-    "رينبو_اجيلينت_تشيمستاتيون_بارس_هيدير_ميتاداتا": "rainbow.agilent.chemstation.parse_header_metadata",
     "رينبو_اجيلينت_تشيمستاتيون_بارس_وبتيكس": "rainbow.agilent.chemstation.parse_optics",
     "رينبو_اجيلينت_تشيمستاتيون_بارس_وف": "rainbow.agilent.chemstation.parse_uv",
     "رينبو_اجيلينت_تشيمستاتيون_بارس_وف_بارتيال": "rainbow.agilent.chemstation.parse_uv_partial",
     "رينبو_اجيلينت_تشيمستاتيون_جلب_كسمل_فيالنوم": "rainbow.agilent.chemstation.get_xml_vialnum",
     "رينبو_اجيلينت_تشيمستاتيون_جلب_نيكستستر": "rainbow.agilent.chemstation.get_nextstr",
-    "رينبو_اجيلينت_تشيمستاتيون_داتافيل_ناميس": "rainbow.agilent.chemstation.datafile_names",
     "رينبو_اجيلينت_تشيمستاتيون_ديكود_داوبل_فرق": "rainbow.agilent.chemstation.decode_double_delta",
     "رينبو_اجيلينت_تشيمستاتيون_ديكود_فرق": "rainbow.agilent.chemstation.decode_delta",
     "رينبو_اجيلينت_تشيمستاتيون_ديكود_وف_اري": "rainbow.agilent.chemstation.decode_uv_array",
     "رينبو_اجيلينت_تشيمستاتيون_ديكود_وف_فرق": "rainbow.agilent.chemstation.decode_uv_delta",
-    "رينبو_اجيلينت_تشيمستاتيون_مس_سكان_تيميس": "rainbow.agilent.chemstation.ms_scan_times",
-    "رينبو_اجيلينت_سيرسلت_اقرأ": "rainbow.agilent.sirslt.read",
-    "رينبو_اجيلينت_سيرسلت_اقرأ_ميتاداتا": "rainbow.agilent.sirslt.read_metadata",
-    "رينبو_اجيلينت_سيرسلت_تيتشنيكوي": "rainbow.agilent.sirslt.technique",
-    "رينبو_اجيلينت_سيرسلت_جد_فيليس": "rainbow.agilent.sirslt.find_files",
-    "رينبو_اجيلينت_سيرسلت_هل_سيرسلت": "rainbow.agilent.sirslt.is_sirslt",
     "رينبو_اجيلينت_ماسشونتير_اقرأ_افتراضي_ماسكال_روس": "rainbow.agilent.masshunter.read_default_masscal_rows",
     "رينبو_اجيلينت_ماسشونتير_اقرأ_داد_سيجنالس": "rainbow.agilent.masshunter.read_dad_signals",
     "رينبو_اجيلينت_ماسشونتير_اقرأ_داد_هيدير": "rainbow.agilent.masshunter.read_dad_header",
-    "رينبو_اجيلينت_ماسشونتير_اقرأ_سكان_تابل": "rainbow.agilent.masshunter.read_scan_table",
     "رينبو_اجيلينت_ماسشونتير_اقرأ_سكان_ريكوردس": "rainbow.agilent.masshunter.read_scan_records",
     "رينبو_اجيلينت_ماسشونتير_اقرأ_كومبليكستيب": "rainbow.agilent.masshunter.read_complextype",
     "رينبو_اجيلينت_ماسشونتير_اقرأ_نوع": "rainbow.agilent.masshunter.read_type",
@@ -80,9 +66,6 @@ RAINBOW_API_FUNCS = {
     "رينبو_اجيلينت_ماسشونتير_بروفيل_بيانات_ملف_يكستراكت_تراسيس": "rainbow.agilent.masshunter.ProfileDataFile.extract_traces",
     "رينبو_اجيلينت_ماسشونتير_بين_إلى_جريد": "rainbow.agilent.masshunter.bin_to_grid",
     "رينبو_اجيلينت_ماسشونتير_ديكومبريس_ينتين_قائمة": "rainbow.agilent.masshunter.decompress_inten_list",
-    "رينبو_اجيلينت_ماسشونتير_ريكورد_دتيب": "rainbow.agilent.masshunter.record_dtype",
-    "رينبو_اجيلينت_ماسشونتير_سكان_تيميس": "rainbow.agilent.masshunter.scan_times",
-    "رينبو_اجيلينت_ماسشونتير_سكان_ميتاداتا": "rainbow.agilent.masshunter.scan_metadata",
     "رينبو_اجيلينت_ماسشونتير_سيجمينت_هل_رل": "rainbow.agilent.masshunter.segment_is_rle",
     "رينبو_اجيلينت_ماسشونتير_سينترويد_بيانات_ملف": "rainbow.agilent.masshunter.CentroidDataFile",
     "رينبو_اجيلينت_ماسشونتير_سينترويد_بيانات_ملف_إلى_كسفستر": "rainbow.agilent.masshunter.CentroidDataFile.to_csvstr",
@@ -95,24 +78,13 @@ RAINBOW_API_FUNCS = {
     "رينبو_اجيلينت_ماسشونتير_عدد_سكانس": "rainbow.agilent.masshunter.count_scans",
     "رينبو_اجيلينت_ماسشونتير_كاليبرات_مز": "rainbow.agilent.masshunter.calibrate_mz",
     "رينبو_اجيلينت_ماسشونتير_نوع_حجم": "rainbow.agilent.masshunter.type_size",
-    "رينبو_اجيلينت_ميثود_اقرأ_اكق_ميثود": "rainbow.agilent.method.read_acq_method",
     "رينبو_اجيلينت_ميثود_اكويسيتيون_تيتشنيكوي": "rainbow.agilent.method.acquisition_technique",
     "رينبو_اجيلينت_ميثود_اكويسيتيون_موديس": "rainbow.agilent.method.acquisition_modes",
     "رينبو_اجيلينت_ميثود_بارس_ينجيكتيون_ميتاداتا": "rainbow.agilent.method.parse_injection_metadata",
     "رينبو_اجيلينت_ميثود_تاج_اكويسيتيون_موديس": "rainbow.agilent.method.tag_acquisition_modes",
-    "رينبو_اجيلينت_ميثود_تاج_مس_سيجمينتس": "rainbow.agilent.method.tag_ms_segments",
-    "رينبو_اجيلينت_ميثود_تاج_مس_سيجنالس": "rainbow.agilent.method.tag_ms_signals",
-    "رينبو_اجيلينت_ميثود_حالة_شغّل": "rainbow.agilent.method.state_run",
     "رينبو_اجيلينت_ميثود_ديكود_نص": "rainbow.agilent.method.decode_text",
-    "رينبو_اجيلينت_ميثود_مس_ديتيكتورس": "rainbow.agilent.method.ms_detectors",
-    "رينبو_اجيلينت_ميثود_مس_سيجنالس": "rainbow.agilent.method.ms_signals",
     "رينبو_اجيلينت_وبينلاب_اقرأ": "rainbow.agilent.openlab.read",
-    "رينبو_اجيلينت_وبينلاب_اقرأ_ارتشيف": "rainbow.agilent.openlab.read_archive",
     "رينبو_اجيلينت_وبينلاب_اقرأ_ميتاداتا": "rainbow.agilent.openlab.read_metadata",
-    "رينبو_اجيلينت_وبينلاب_بارس_مانيفيست_روت": "rainbow.agilent.openlab.parse_manifest_root",
-    "رينبو_اجيلينت_وبينلاب_بيلود_ناميس": "rainbow.agilent.openlab.payload_names",
-    "رينبو_اجيلينت_وبينلاب_ديكود_ارتشيف": "rainbow.agilent.openlab.decode_archive",
-    "رينبو_اجيلينت_وبينلاب_مانيفيست_روت": "rainbow.agilent.openlab.manifest_root",
     "رينبو_اجيلينت_ينجيكتيون_بيكس": "rainbow.agilent.injection_peaks",
     "رينبو_اجيلينت_ينجيكتيون_ديرس": "rainbow.agilent.injection_dirs",
     "رينبو_اسم_إلى_اسم": "rainbow.asm.to_asm",
@@ -124,9 +96,7 @@ RAINBOW_API_FUNCS = {
     "رينبو_اسم_تسلسل_فروم_اسم": "rainbow.asm.sequence_from_asm",
     "رينبو_اسم_تسلسل_يكسبورت_اسم": "rainbow.asm.sequence_export_asm",
     "رينبو_اسم_تسلسل_يكسبورت_اسم_بير_ينجيكتيون": "rainbow.asm.sequence_export_asm_per_injection",
-    "رينبو_اسم_ديفيك_من": "rainbow.asm.device_of",
     "رينبو_اسم_فروم_اسم": "rainbow.asm.from_asm",
-    "رينبو_اسم_ميسوريمينتس": "rainbow.asm.measurements",
     "رينبو_اسم_يسو_تيميستامب": "rainbow.asm.iso_timestamp",
     "رينبو_اسم_يكسبورت_اسم": "rainbow.asm.export_asm",
     "رينبو_اقرأ": "rainbow.read",
@@ -139,7 +109,6 @@ RAINBOW_API_FUNCS = {
     "رينبو_داتاديريكتوري_بيانات_ديريكتوري_جلب_معلومات": "rainbow.datadirectory.DataDirectory.get_info",
     "رينبو_داتاديريكتوري_بيانات_ديريكتوري_جلب_ملف": "rainbow.datadirectory.DataDirectory.get_file",
     "رينبو_داتاديريكتوري_بيانات_ديريكتوري_قائمة_انالوج": "rainbow.datadirectory.DataDirectory.list_analog",
-    "رينبو_داتاديريكتوري_بيانات_ديريكتوري_ميسوريمينتس": "rainbow.datadirectory.DataDirectory.measurements",
     "رينبو_داتاديريكتوري_بيانات_ديريكتوري_يكسبورت_اسم": "rainbow.datadirectory.DataDirectory.export_asm",
     "رينبو_داتاديريكتوري_بيانات_ديريكتوري_يكسبورت_كسف": "rainbow.datadirectory.DataDirectory.export_csv",
     "رينبو_داتاديريكتوري_بيانات_ديريكتوري_يكستراكت_تراسيس": "rainbow.datadirectory.DataDirectory.extract_traces",
@@ -205,26 +174,12 @@ RAINBOW_API_FUNCS = {
     "رينبو_واتيرس_ماسلينكس_بارس_فونكدات_8": "rainbow.waters.masslynx.parse_funcdat8",
     "رينبو_واتيرس_ماسلينكس_بارس_كومباوند_ناميس": "rainbow.waters.masslynx.parse_compound_names",
     "رينبو_واتيرس_ماسلينكس_بارس_ميتاداتا": "rainbow.waters.masslynx.parse_metadata",
-    "رينبو_واتيرس_ماسلينكس_بير_سكان_بيانات_ملف": "rainbow.waters.masslynx.PerScanDataFile",
-    "رينبو_واتيرس_ماسلينكس_بير_سكان_بيانات_ملف_إلى_كسفستر": "rainbow.waters.masslynx.PerScanDataFile.to_csvstr",
-    "رينبو_واتيرس_ماسلينكس_بير_سكان_بيانات_ملف_بلوت": "rainbow.waters.masslynx.PerScanDataFile.plot",
-    "رينبو_واتيرس_ماسلينكس_بير_سكان_بيانات_ملف_جلب_معلومات": "rainbow.waters.masslynx.PerScanDataFile.get_info",
-    "رينبو_واتيرس_ماسلينكس_بير_سكان_بيانات_ملف_سكان": "rainbow.waters.masslynx.PerScanDataFile.scan",
-    "رينبو_واتيرس_ماسلينكس_بير_سكان_بيانات_ملف_ماس_لابيلس": "rainbow.waters.masslynx.PerScanDataFile.mass_labels",
-    "رينبو_واتيرس_ماسلينكس_بير_سكان_بيانات_ملف_يكسبورت_كسف": "rainbow.waters.masslynx.PerScanDataFile.export_csv",
-    "رينبو_واتيرس_ماسلينكس_بير_سكان_بيانات_ملف_يكستراكت_تراسيس": "rainbow.waters.masslynx.PerScanDataFile.extract_traces",
-    "رينبو_واتيرس_ماسلينكس_ديكود_فونكدات_6": "rainbow.waters.masslynx.decode_funcdat6",
-    "رينبو_واتيرس_ماسلينكس_ديكود_فونكدات_8": "rainbow.waters.masslynx.decode_funcdat8",
     "رينبو_واتيرس_ماسلينكس_كالك_فراك": "rainbow.waters.masslynx.calc_frac",
     "رينبو_واتيرس_ماسلينكس_كاليبرات": "rainbow.waters.masslynx.calibrate",
 }
 
 RAINBOW_API_CONSTS = {
-    "رينبو_اجيلينت_تشيمستاتيون_MS_MZ_PER_دالتون": "rainbow.agilent.chemstation.MS_MZ_PER_DALTON",
-    "رينبو_اجيلينت_تشيمستاتيون_MS_MZ_STEP": "rainbow.agilent.chemstation.MS_MZ_STEP",
     "رينبو_اجيلينت_ماسشونتير_HRMS_MZ_FLOOR": "rainbow.agilent.masshunter.HRMS_MZ_FLOOR",
-    "رينبو_اجيلينت_ماسشونتير_MORE_بلوكس": "rainbow.agilent.masshunter.MORE_BLOCKS",
-    "رينبو_اجيلينت_ميثود_MS_MZ_STEP": "rainbow.agilent.method.MS_MZ_STEP",
     "رينبو_اجيلينت_وبينلاب_UV_FIXED_POINT_SHIFT": "rainbow.agilent.openlab.UV_FIXED_POINT_SHIFT",
     "رينبو_ديبوج_تشيمستاتيون_نص_NAME": "rainbow.debug.chemstation_text.NAME",
     "رينبو_ديبوج_تشيمستاتيون_هيدير_NAME": "rainbow.debug.chemstation_header.NAME",
@@ -236,16 +191,14 @@ RAINBOW_API_CONSTS = {
     "رينبو_ديبوج_واتيرس_هيدير_NAME": "rainbow.debug.waters_header.NAME",
     "رينبو_ديبوج_واتيرس_ينف_NAME": "rainbow.debug.waters_inf.NAME",
     "رينبو_ديبوج_يني_NAME": "rainbow.debug.ini.NAME",
-    "رينبو_ريكورديد": "rainbow.RECORDED",
-    "رينبو_واتيرس_ماسلينكس_ريكورديد": "rainbow.waters.masslynx.RECORDED",
 }
 
-IMPORT_MODULES = ['rainbow', 'rainbow.agilent', 'rainbow.agilent.acaml', 'rainbow.agilent.amx', 'rainbow.agilent.chemstation', 'rainbow.agilent.masshunter', 'rainbow.agilent.method', 'rainbow.agilent.openlab', 'rainbow.agilent.sequence', 'rainbow.agilent.sirslt', 'rainbow.asm', 'rainbow.datadirectory', 'rainbow.datafile', 'rainbow.datasequence', 'rainbow.debug', 'rainbow.debug.chemstation_header', 'rainbow.debug.chemstation_text', 'rainbow.debug.dotnet', 'rainbow.debug.ini', 'rainbow.debug.method', 'rainbow.debug.mzxml', 'rainbow.debug.reg', 'rainbow.debug.waters_header', 'rainbow.debug.waters_inf', 'rainbow.debug.xml', 'rainbow.waters', 'rainbow.waters.masslynx']
+IMPORT_MODULES = ['rainbow', 'rainbow.agilent', 'rainbow.agilent.acaml', 'rainbow.agilent.chemstation', 'rainbow.agilent.masshunter', 'rainbow.agilent.method', 'rainbow.agilent.openlab', 'rainbow.agilent.sequence', 'rainbow.asm', 'rainbow.datadirectory', 'rainbow.datafile', 'rainbow.datasequence', 'rainbow.debug', 'rainbow.debug.chemstation_header', 'rainbow.debug.chemstation_text', 'rainbow.debug.dotnet', 'rainbow.debug.ini', 'rainbow.debug.method', 'rainbow.debug.mzxml', 'rainbow.debug.reg', 'rainbow.debug.waters_header', 'rainbow.debug.waters_inf', 'rainbow.debug.xml', 'rainbow.waters', 'rainbow.waters.masslynx']
 IMPORT_CHECK = r"(?<![\w.])(?:rainbow)\."
 IMPORT_STATEMENT = "import " + ", ".join(IMPORT_MODULES)
 
 RAINBOW_API_HELP = [
-    "# rainbow_api - مكتبة rainbow للغة APL",
+    "# rainbow_api - مكتبة rainbow_api — مكتبة rainbow للغة APL للغة APL",
 ]
 
 _RAINBOW_API_TOKEN = re.compile(
